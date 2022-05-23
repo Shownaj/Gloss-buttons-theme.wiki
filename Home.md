@@ -8,3 +8,4 @@ Refer this thread to get help on your coding as I only create by learning users 
 [Help](https://community.home-assistant.io/t/fun-with-custom-button-card/238450/397)
 
 
+[Post](https://community.home-assistant.io/t/fun-with-custom-button-card/238450/432?u=shan)
